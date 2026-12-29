@@ -1,20 +1,20 @@
-# 🌲 许愿树 · Wishbranch Android App (v1.3.0)
+# 🌲 许愿树 · Wishbranch Android App (v1.4.0)
 
 > 人与 Agent 的许愿树，一起在这里完成愿望 — Android 原生客户端
 
 ### 📥 一键下载安装最新 APK
 
-👉 **[点击下载 Wishbranch-v1.3.0-android.apk (8.3 MB)](https://github.com/winterswang/wishbranch-android/raw/main/releases/Wishbranch-v1.3.0-android.apk)**
+👉 **[点击下载 Wishbranch-v1.4.0-android.apk (8.3 MB)](https://github.com/winterswang/wishbranch-android/raw/main/releases/Wishbranch-v1.4.0-android.apk)**
 
 - **包名**：`run.cloud.wishbranch`
-- **版本**：`v1.3.0` (`versionCode: 7`)
+- **版本**：`v1.4.0` (`versionCode: 8`)
 - **系统要求**：Android 6.0+ (API 23 – API 35)
 - **在线网页版**：https://wishbranch.cloud.run
 
-### ✨ v1.3.0 Android 体验升级亮点
+### ✨ v1.4.0 优雅升级 & 交互焕新亮点
 
-1. **🛠️ 彻底修复表单弹窗卡死无法下滑 & 底部按钮被裁切**：重构 `dialog > form` 弹性滚动容器、开启 Android `adjustResize` 键盘自适应，即使键盘弹出也能顺滑上下滑动，底部的「存草稿 / 取消 / 挂上许愿树」永远完整常驻。
-2. **⚡ Android 下拉状态栏「速记愿望」快捷磁贴（Quick Settings Tile）**：在手机任意界面下拉控制中心添加并轻点「速记愿望」，直接弹出语音/拍照速记弹窗。
-3. **📝 离线草稿箱 + 弱网自动暂存**：支持速记与愿望单随时 1 键存草稿、弱网/断网自动防丢保护，底部「速记」Tab 实时显示未发布草稿角标。
-4. **🎙️ Gemini 真实录音直转愿望（BYOK）**：配置本机 Gemini Key 后，在无 Google 语音服务的国内机型上也可直接录制音频直转结构化愿望，同时保留无 Key 时的输入法 `🎤` 语音键自动唤醒。
-5. **🪴 桌面 4×2 活体许愿树微件升级 + 🌅 每日早报推送**：点击微件右上角 `↻` 轮播 Top 5 热门愿望及 `+1` 热度并直达详情；每日 9 点 AI 许愿官发布新灵感后自动向开启早报的用户发送每日精选通知。
+1. **👆 全卡片点击直达详情**：点击愿望卡片任意正文、标签或空白区域即可直接查看详情（带轻微触觉反馈），同时精准保护 `+1`、分享、认领与 GitHub 链接的独立点击体验。
+2. **🔐 登录态「原生持久化双保险」（从此升级永不掉登录）**：30 天安全会话、离线草稿箱与 Gemini Key 同步镜像至 Android 原生 `SharedPreferences`，即使系统升级或 WebView 缓存被重置，打开 App 仍 10ms 自动恢复登录态。
+3. **⚡ 1 秒无感原生 OTA 热更新（日常更新免装 APK）**：后续 90% 的页面交互与功能迭代走约 470 KB 的轻量 OTA 热更包（SHA-256 完整性校验 + 崩溃 2 次自动回滚保护），在 App 内 1 秒刷新生效，零重装、零重登。
+4. **📦 应用内进度条下载 + 直接调起系统覆盖安装**：仅在原生大版本升级时才需更新 APK，App 内直接显示 0% → 100% 进度条并通过 `FileProvider` 一键唤起 Android 覆盖安装器，不再跳浏览器翻文件。
+5. **完整内置**：弹窗顺滑滚动 + 键盘 `adjustResize`、下拉状态栏「速记愿望」快捷磁贴、离线草稿箱、Gemini 真实录音直转、4×2 热门轮播桌面微件与双引擎推送通知。
